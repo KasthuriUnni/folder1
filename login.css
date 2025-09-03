@@ -1,0 +1,16 @@
+#button {
+  padding: 5px;
+  text-decoration: none;
+  background-color:rgb(89, 89, 220);
+  color: rgb(12, 12, 12);
+  border-radius: 10px;
+}
+#new{
+    text-decoration: none;
+}
+#logo{
+  height: 150px;
+  width: 150px;
+  position: relative;
+  top: 25px;
+}
